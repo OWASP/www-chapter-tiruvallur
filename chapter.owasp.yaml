@@ -1,0 +1,24 @@
+leaders:
+  - name: Praveen Thiyagarayam
+    email: praveen.thiyagarayam@owasp.org
+  - name: Abisheik Magesh
+    email: magesh.abisheik@owasp.org
+location:
+  country: India
+  country_code: IN
+  region: Tamil Nadu
+  city: Tiruvallur
+  latitude: 13.1394221
+  longitude: 79.9070839
+meetup_group: Tiruvallur-OWASP-Meetup-Group
+name: OWASP Tiruvallur
+repositories:
+  - name: www-chapter-tiruvallur
+    url: https://github.com/OWASP/www-chapter-tiruvallur
+    description: OWASP Foundation Web Repository
+tags:
+  - Tiruvallur
+  - OWASP
+  - Chapter
+  - India
+website: https://owasp.org/www-chapter-tiruvallur
